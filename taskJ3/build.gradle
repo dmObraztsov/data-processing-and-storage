@@ -1,0 +1,26 @@
+plugins {
+    id 'application'
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+}
+
+application {
+    mainClass = 'Spider'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+tasks.register('runChecks', JavaExec) {
+    group = 'verification'
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'SpiderTest'
+}
+
+test {
+    dependsOn runChecks
+    enabled = false
+}
