@@ -1,0 +1,17 @@
+.gradle/
+build/
+out/
+target/
+*.class
+*.iml
+.idea/*
+!.idea/gradle.xml
+!.idea/encodings.xml
+*.key
+*.crt
+*.pem
+*.p12
+*.jks
+.cpcache/
+.clj-kondo/
+.nrepl-port
