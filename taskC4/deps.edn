@@ -1,0 +1,4 @@
+{:paths ["src"]
+ :aliases
+ {:test {:extra-paths ["test"]
+         :main-opts ["-e" "(require 'task-c4-test) (let [r (clojure.test/run-tests 'task-c4-test)] (System/exit (+ (:fail r) (:error r))))"]}}}
