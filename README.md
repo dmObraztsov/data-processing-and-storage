@@ -12,7 +12,7 @@
 | [taskJ2](taskJ2) | 21 | Сравнение способов синхронизации списка | `.\gradlew.bat run --args="check"` |
 | [taskJ3](taskJ3) | 21 | Параллельный обход связанных страниц | `.\gradlew.bat run --args="http://127.0.0.1:8080"` |
 
-Для сборки и проверки выполните `.\gradlew.bat build` в Windows или `./gradlew build` в Linux и macOS. В J1 тесты запускает JUnit, в J2 и J3 задача Gradle `runChecks` вызывает встроенные проверки.
+Для сборки и проверки выполните `.\gradlew.bat build` в Windows или `./gradlew build` в Linux и macOS. В J1 и J2 тесты запускает JUnit 5 (отдельно через `.\gradlew.bat test`). В J3 задача Gradle `runChecks` вызывает встроенные проверки.
 
 В J1 команда `init-ca --help` показывает параметры создания ключа центра сертификации. Сгенерированные ключи и сертификаты остаются локально.
 

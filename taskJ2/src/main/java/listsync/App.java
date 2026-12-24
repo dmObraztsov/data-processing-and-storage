@@ -34,7 +34,7 @@ public final class App {
                 Синхронизированный список. Режимы:
                   custom [нити] [задержкаМс]   свой список, по умолчанию 2 нити и 1000 мс
                   sync   [нити] [задержкаМс]   Collections.synchronizedList
-                  check                        проверки списков и тесты ListSyncTest
+                  check                        встроенные проверки списков
                   bench  [нити] [задержкаМс] [длительностьМс] [длина]
                                                замер шагов, по умолчанию 4 50 5000 120
 
@@ -102,7 +102,6 @@ public final class App {
         checkSorts(new CoarseStringList(), "synchronizedList");
         checkIntegrity(new FineGrainedStringList(), "свой список");
         checkIntegrity(new CoarseStringList(), "synchronizedList");
-        ListSyncTest.run();
         System.out.println("check: ok");
     }
 
